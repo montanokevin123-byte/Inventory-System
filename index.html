@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAFERPH Inventory | Warehouse</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>SAFERPH Warehouse Management</h1>
+            <p id="status">Connecting to Cloud...</p>
+        </header>
+
+        <div class="card">
+            <h3>Add New Equipment</h3>
+            <div class="form-grid">
+                <input type="text" id="itemName" placeholder="Item Name (e.g. Drone)">
+                <input type="text" id="serialNo" placeholder="Serial Number">
+                <select id="category">
+                    <option value="Gadgets">Gadgets</option>
+                    <option value="Armaments">Armaments</option>
+                    <option value="Comms">Communications</option>
+                </select>
+                <input type="number" id="quantity" placeholder="Quantity">
+                
+                <div class="checkbox-group">
+                    <input type="checkbox" id="isServiceable" checked>
+                    <label for="isServiceable">Is Serviceable? (True/False)</label>
+                </div>
+
+                <button id="saveBtn">Save to Inventory</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Live Stock List</h3>
+            <div class="table-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Item Name</th>
+                            <th>Category</th>
+                            <th>Serial No.</th>
+                            <th>Qty</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="inventoryList">
+                        </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
